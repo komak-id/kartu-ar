@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web AR - Kursi</title>
+  <link rel="stylesheet" href="./css/style.css?v=3" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <button id="ar-btn" type="button">Mulai AR</button>
+  <div id="overlay" hidden>
+    <p id="hint"></p>
+    <div class="bar">
+      <button id="move-btn" type="button" hidden>Pindahkan</button>
+      <button id="exit-btn" type="button">Keluar</button>
+    </div>
+  </div>
+  <script type="module" src="./js/main.js?v=3"></script>
+</body>
+</html>
